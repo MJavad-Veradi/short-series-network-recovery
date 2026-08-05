@@ -1,0 +1,65 @@
+{
+  "graphs": [
+    "feedback_cycle",
+    "driver_hub",
+    "feedforward_reciprocal"
+  ],
+  "edge_strengths": {
+    "weak": 0.08,
+    "moderate": 0.15
+  },
+  "self_lags": {
+    "low": 0.2,
+    "high": 0.45
+  },
+  "conditions": [
+    "ideal",
+    "measurement",
+    "observation",
+    "context_observed",
+    "context_hidden"
+  ],
+  "heterogeneity": {
+    "levels": [
+      "homogeneous",
+      "moderate"
+    ],
+    "sigma": 0.18,
+    "clip": [
+      0.75,
+      1.25
+    ],
+    "varied_parameters": [
+      "self_lags",
+      "context_loadings"
+    ],
+    "fixed_parameters": [
+      "cross_edge_topology",
+      "cross_edge_coefficients"
+    ]
+  },
+  "profiles": 40,
+  "replications_per_profile": 5,
+  "series": 24000,
+  "methods": [
+    "latent_var",
+    "ordinary_var",
+    "sparse_var",
+    "pcmci"
+  ],
+  "selection": {
+    "ordinary_var": "two-sided p < 0.05",
+    "sparse_var": "blocked one-standard-error lasso with 60 percent fold stability",
+    "pcmci": "ParCorr, lag 0 to 1, p < 0.05",
+    "fdr_sensitivity": "Benjamini-Hochberg across 20 cross-variable tests"
+  },
+  "bootstrap": {
+    "replications": 1000,
+    "seed": 20500804
+  },
+  "seeds": {
+    "simulation": 20400804,
+    "heterogeneity": 20301004,
+    "bootstrap": 20500804
+  }
+}

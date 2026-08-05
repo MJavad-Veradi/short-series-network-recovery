@@ -1,0 +1,21 @@
+{
+  "scope": "stationary_linear",
+  "time_step": "one scheduled assessment opportunity",
+  "nodes": [
+    "worried",
+    "rumination",
+    "down",
+    "avoid_activity",
+    "positive"
+  ],
+  "innovation_sd": 0.7,
+  "context": {
+    "phi": 0.95,
+    "loading_scale": 0.35,
+    "avoidance_ratio": 0.4,
+    "positive_ratio": 0.8
+  },
+  "prompt_latent_amplitude": 0.24,
+  "interpretation": "the observation layer is Fisher-informed. the latent graph and slow context are controlled simulation choices, not estimates of the Fisher participants causal system.",
+  "population_limit": "the model reproduces pooled temporal summaries but underrepresents between-participant variation in persistence."
+}

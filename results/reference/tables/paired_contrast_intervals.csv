@@ -1,0 +1,121 @@
+method,contrast,metric,estimate,bootstrap_ci_low,bootstrap_ci_high,bootstrap_se,bootstrap_replicates,method_label
+ordinary_var,context_hidden_minus_context_observed,f1,0.1732898646492396,0.1610179266480046,0.1853640426413863,0.0060588347388339,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,recall,0.1891666666666666,0.175728298611111,0.2031258680555556,0.0071724829477973,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,false_positive_rate,0.0521428571428571,0.0460993303571428,0.0588545386904761,0.0034175589009741,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,structural_hamming_distance,-0.405,-0.4850416666666666,-0.3281093749999998,0.0397885316625435,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,selected_cross_edges,1.865,1.7118750000000005,2.0306562499999994,0.0818493949390018,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,signed_edge_recovery_unconditional,0.1909722222222222,0.1777777777777777,0.2045842013888887,0.0070971251251138,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,direction_recovery_unconditional,0.1372395833333333,0.1247395833333333,0.1501041666666666,0.0064615543935863,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,exact_cross_graph_recovery,0.0022916666666666,0.0004166666666666,0.0047916666666666,0.0011181657923508,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,cross_true_edge_mae,0.012811805864043,0.0105114744107714,0.0153225255086918,0.0012482972779916,1000,Ordinary VAR
+ordinary_var,context_hidden_minus_context_observed,null_edge_magnitude,0.0154768616176294,0.0138493260623541,0.0169944537218191,0.0007651859334177,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,f1,-0.0493048733673733,-0.0619724392794704,-0.0378832544770044,0.0062401076811961,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,recall,-0.0452777777777777,-0.0563585069444444,-0.0350347222222222,0.0054771701244628,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,false_positive_rate,0.000282738095238,-0.0023065476190476,0.0028575148809523,0.0012797794463216,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,structural_hamming_distance,0.275625,0.20165625,0.3483333333333335,0.0396119089973053,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,selected_cross_edges,-0.2677083333333333,-0.3398125,-0.2045520833333333,0.0351124539136258,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,signed_edge_recovery_unconditional,-0.0451736111111111,-0.0564244791666666,-0.035103298611111,0.0055375688079956,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,direction_recovery_unconditional,-0.0490625,-0.0623971354166667,-0.0367174479166666,0.0066262194437715,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,exact_cross_graph_recovery,-0.0020833333333333,-0.005,0.0,0.0012865040027712,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,cross_true_edge_mae,0.0113673282514228,0.0084534820384983,0.0147338792648645,0.0015542752230902,1000,Ordinary VAR
+ordinary_var,measurement_minus_ideal,null_edge_magnitude,0.004779122232257,0.0030468975463901,0.0069971538296137,0.0010167730295592,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,f1,-0.0632706772394272,-0.0786538602601102,-0.0484758161398786,0.0075667650680825,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,recall,-0.0555208333333333,-0.0699661458333333,-0.0423229166666666,0.0068661807702987,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,false_positive_rate,0.0008928571428571,-0.0023962053571428,0.0041517857142857,0.0016457159856913,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,structural_hamming_distance,0.345625,0.2631145833333331,0.429171875,0.0420494135992812,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,selected_cross_edges,-0.320625,-0.4260677083333331,-0.2270833333333334,0.0518452675950889,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,signed_edge_recovery_unconditional,-0.0568055555555555,-0.0712152777777777,-0.0437786458333333,0.0068855087461051,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,direction_recovery_unconditional,-0.05140625,-0.0653645833333333,-0.0382291666666666,0.0068409608726663,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,exact_cross_graph_recovery,-0.0002083333333333,-0.0008333333333333,0.0,0.0002805092802201,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,cross_true_edge_mae,0.0144075644724152,0.0111035870070696,0.0180248180675092,0.0018812931599744,1000,Ordinary VAR
+ordinary_var,observation_minus_measurement,null_edge_magnitude,0.0142788768974151,0.0109661236872184,0.0176311052627243,0.0016841774749863,1000,Ordinary VAR
+latent_var,context_hidden_minus_context_observed,f1,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,recall,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,false_positive_rate,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,structural_hamming_distance,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,selected_cross_edges,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,signed_edge_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,direction_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,exact_cross_graph_recovery,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,cross_true_edge_mae,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,context_hidden_minus_context_observed,null_edge_magnitude,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,f1,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,recall,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,false_positive_rate,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,structural_hamming_distance,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,selected_cross_edges,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,signed_edge_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,direction_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,exact_cross_graph_recovery,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,cross_true_edge_mae,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,measurement_minus_ideal,null_edge_magnitude,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,f1,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,recall,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,false_positive_rate,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,structural_hamming_distance,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,selected_cross_edges,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,signed_edge_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,direction_recovery_unconditional,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,exact_cross_graph_recovery,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,cross_true_edge_mae,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+latent_var,observation_minus_measurement,null_edge_magnitude,0.0,0.0,0.0,0.0,1000,Latent-data VAR upper bound
+pcmci,context_hidden_minus_context_observed,f1,0.1216172103359603,0.1093543531988844,0.1328925233331483,0.0058908175667084,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,recall,0.1069791666666666,0.0957977430555555,0.1172586805555555,0.0054661933596804,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,false_positive_rate,0.0361458333333333,0.0327217261904761,0.0394505208333333,0.0016691300446414,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,structural_hamming_distance,-0.1358333333333333,-0.1927083333333333,-0.0789583333333334,0.0287947454794853,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,selected_cross_edges,1.1479166666666665,1.0449999999999997,1.2375625000000006,0.0491353247996184,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,signed_edge_recovery_unconditional,0.1072916666666666,0.0961788194444444,0.1175373263888889,0.0054622757953631,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,direction_recovery_unconditional,0.0906770833333333,0.0799986979166666,0.1011484375,0.0054371730258723,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,exact_cross_graph_recovery,0.0004166666666666,0.0,0.0014583333333333,0.0003896476135725,1000,PCMCI+
+pcmci,context_hidden_minus_context_observed,cross_true_edge_mae,,,,,0,PCMCI+
+pcmci,context_hidden_minus_context_observed,null_edge_magnitude,,,,,0,PCMCI+
+pcmci,measurement_minus_ideal,f1,-0.0406166588041588,-0.0525182337049524,-0.0306714237151737,0.0057692029941853,1000,PCMCI+
+pcmci,measurement_minus_ideal,recall,-0.0330208333333333,-0.0421892361111111,-0.0246831597222222,0.004508172992982,1000,PCMCI+
+pcmci,measurement_minus_ideal,false_positive_rate,0.0027083333333333,0.0007284226190476,0.0047477678571428,0.0010667290800033,1000,PCMCI+
+pcmci,measurement_minus_ideal,structural_hamming_distance,0.2360416666666666,0.1754062499999998,0.3058437499999999,0.0336614120021083,1000,PCMCI+
+pcmci,measurement_minus_ideal,selected_cross_edges,-0.1602083333333333,-0.2173125000000001,-0.1056093750000001,0.0278616463176215,1000,PCMCI+
+pcmci,measurement_minus_ideal,signed_edge_recovery_unconditional,-0.0332291666666666,-0.0422647569444444,-0.0247222222222222,0.004531803913823,1000,PCMCI+
+pcmci,measurement_minus_ideal,direction_recovery_unconditional,-0.0361979166666666,-0.0469843749999999,-0.02640234375,0.0052015520895747,1000,PCMCI+
+pcmci,measurement_minus_ideal,exact_cross_graph_recovery,0.0,-0.0008333333333333,0.0008333333333333,0.0003922278523693,1000,PCMCI+
+pcmci,measurement_minus_ideal,cross_true_edge_mae,,,,,0,PCMCI+
+pcmci,measurement_minus_ideal,null_edge_magnitude,,,,,0,PCMCI+
+pcmci,observation_minus_measurement,f1,-0.0775429743867243,-0.097072826854858,-0.0584799794823232,0.0098376876837035,1000,PCMCI+
+pcmci,observation_minus_measurement,recall,-0.06,-0.0754539930555555,-0.0450329861111111,0.0076974161302962,1000,PCMCI+
+pcmci,observation_minus_measurement,false_positive_rate,0.0008928571428571,-0.0021741071428571,0.0038102678571428,0.001514874566687,1000,PCMCI+
+pcmci,observation_minus_measurement,structural_hamming_distance,0.3725,0.2747812499999997,0.4746354166666665,0.048839486781054,1000,PCMCI+
+pcmci,observation_minus_measurement,selected_cross_edges,-0.3475,-0.4529427083333333,-0.246859375,0.0527285429196667,1000,PCMCI+
+pcmci,observation_minus_measurement,signed_edge_recovery_unconditional,-0.0611805555555555,-0.0765624999999999,-0.0462092013888888,0.007801190508479,1000,PCMCI+
+pcmci,observation_minus_measurement,direction_recovery_unconditional,-0.0554166666666666,-0.06975,-0.0413463541666666,0.0073217037303858,1000,PCMCI+
+pcmci,observation_minus_measurement,exact_cross_graph_recovery,-0.0002083333333333,-0.0008333333333333,0.0,0.0002586453354737,1000,PCMCI+
+pcmci,observation_minus_measurement,cross_true_edge_mae,,,,,0,PCMCI+
+pcmci,observation_minus_measurement,null_edge_magnitude,,,,,0,PCMCI+
+sparse_var,context_hidden_minus_context_observed,f1,0.2508936430070331,0.232650712951175,0.2676054823980143,0.0090438958626701,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,recall,0.2594444444444444,0.2357291666666668,0.2831249999999999,0.0122116947994733,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,false_positive_rate,0.1180208333333333,0.1062942708333333,0.1295122767857143,0.0058705639305037,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,structural_hamming_distance,0.095625,0.0137447916666666,0.18021875,0.0417771810144394,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,selected_cross_edges,3.2089583333333334,2.902432291666666,3.506046874999999,0.1500046752453983,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,signed_edge_recovery_unconditional,0.2594791666666666,0.2358958333333332,0.2828559027777778,0.0122344518104387,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,direction_recovery_unconditional,0.1796875,0.1608815104166666,0.1963580729166666,0.0090872976694294,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,exact_cross_graph_recovery,0.0002083333333333,0.0,0.0010416666666666,0.0002764444193741,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,cross_true_edge_mae,-0.0096133146259471,-0.0115569042448406,-0.0076549353827007,0.00099754822586,1000,Sparse VAR
+sparse_var,context_hidden_minus_context_observed,null_edge_magnitude,0.0125837960238539,0.0113313491865363,0.0138425695754155,0.0006385744778077,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,f1,-0.0272320954508454,-0.0365042286128223,-0.0174869630080567,0.0047979894667109,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,recall,-0.0191666666666666,-0.0256614583333333,-0.0123246527777777,0.0033997177932433,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,false_positive_rate,-0.0012946428571428,-0.0028723958333333,0.0002979910714285,0.0008137063140987,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,structural_hamming_distance,0.096875,0.05978125,0.1312552083333333,0.0181070178815242,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,selected_cross_edges,-0.133125,-0.187921875,-0.0774947916666666,0.0276381617200029,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,signed_edge_recovery_unconditional,-0.0190277777777777,-0.0256258680555555,-0.0121519097222222,0.0034045344979782,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,direction_recovery_unconditional,-0.02078125,-0.0278138020833333,-0.0127070312499999,0.0038388114564682,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,exact_cross_graph_recovery,0.0,0.0,0.0,0.0,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,cross_true_edge_mae,0.0017018501445867,0.0011902332168739,0.0022439517591314,0.0002613223725037,1000,Sparse VAR
+sparse_var,measurement_minus_ideal,null_edge_magnitude,-6.19563114316196e-05,-0.0001717867489232,3.6162542831986864e-05,5.323872859921781e-05,1000,Sparse VAR
+sparse_var,observation_minus_measurement,f1,-0.0037241959429459,-0.0109615812139249,0.0032486115447052,0.0036902387414997,1000,Sparse VAR
+sparse_var,observation_minus_measurement,recall,-0.0015972222222222,-0.0068776041666666,0.0036128472222222,0.0027066280947824,1000,Sparse VAR
+sparse_var,observation_minus_measurement,false_positive_rate,0.005297619047619,0.0029315476190476,0.0075892857142857,0.0011834585977897,1000,Sparse VAR
+sparse_var,observation_minus_measurement,structural_hamming_distance,0.08375,0.0424947916666666,0.1268854166666666,0.0217586566792615,1000,Sparse VAR
+sparse_var,observation_minus_measurement,selected_cross_edges,0.0645833333333333,0.0189479166666666,0.1110468749999999,0.0245569976360109,1000,Sparse VAR
+sparse_var,observation_minus_measurement,signed_edge_recovery_unconditional,-0.0024999999999999,-0.0076744791666666,0.0027430555555555,0.0026986835518316,1000,Sparse VAR
+sparse_var,observation_minus_measurement,direction_recovery_unconditional,-0.00125,-0.00744921875,0.0049479166666666,0.0032187760271356,1000,Sparse VAR
+sparse_var,observation_minus_measurement,exact_cross_graph_recovery,0.0,0.0,0.0,0.0,1000,Sparse VAR
+sparse_var,observation_minus_measurement,cross_true_edge_mae,0.0003682838095124,-0.000153090378646,0.0009280910574403,0.0002640461628156,1000,Sparse VAR
+sparse_var,observation_minus_measurement,null_edge_magnitude,0.0005873110627794,0.000362055836735,0.0008337839934811,0.0001174971467356,1000,Sparse VAR

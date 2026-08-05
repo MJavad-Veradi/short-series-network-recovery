@@ -1,0 +1,148 @@
+{
+  "scope": "stationary_linear_only",
+  "completed_run": {
+    "batches": 120,
+    "series": 24000,
+    "method_fits": 96000,
+    "edge_rows": 2400000,
+    "fit_errors": 0,
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.5.1",
+    "tigramite": "5.2.10.1",
+    "matplotlib": "3.9.0",
+    "pyarrow": "25.0.0"
+  },
+  "analysis": {
+    "bootstrap": "two-stage profile and replication bootstrap retaining all design cells",
+    "bootstrap_draws": 1000,
+    "bootstrap_seed": 20500804,
+    "f1_definition": "2*tp/(2*tp+fp+fn); zero when tp is zero and the denominator is positive",
+    "paired_contrasts": [
+      "measurement_minus_ideal",
+      "observation_minus_measurement",
+      "context_hidden_minus_context_observed"
+    ]
+  },
+  "inputs": {
+    "raw_data": {
+      "path": "data/raw/fisher_2017_openesm.parquet",
+      "sha256": "3a7089621a67d56265336ee6344715c7302bc59e515f48b04b1d7d0ba2a3d582"
+    },
+    "model_config": {
+      "path": "config/model.json",
+      "sha256": "8014aeef0dc6d9d28a35612aa1e91336123660bf534e2b9ec8871e13eacf8288"
+    },
+    "benchmark_config": {
+      "path": "config/benchmark.json",
+      "sha256": "fc09267bf3af6ad2074febf64e085b69265a7aa1b0ea71b43c58414501b364fd"
+    }
+  },
+  "implementation": {
+    "config/benchmark.json": {
+      "sha256": "fc09267bf3af6ad2074febf64e085b69265a7aa1b0ea71b43c58414501b364fd"
+    },
+    "config/model.json": {
+      "sha256": "8014aeef0dc6d9d28a35612aa1e91336123660bf534e2b9ec8871e13eacf8288"
+    },
+    "scripts/analyze_results.py": {
+      "sha256": "8b3c6840cbe7b6adb413140daf231e4dacde91c620c3633974e4cce5761c604b"
+    },
+    "scripts/make_figures.py": {
+      "sha256": "ea81b3ef3208a9c9d9006f682d32d9820b7fe0e129f774f9cd1b7fd06266f6b6"
+    },
+    "scripts/prepare_data.py": {
+      "sha256": "e8ed39f1b29e248f13053ec46336dd0b1ab9351b800bd0276623e9207f29a4a1"
+    },
+    "scripts/run_benchmark.py": {
+      "sha256": "d5458a533d33d87c0f3b420d73771cc8074f6ee7f84e8e40b8b6a462f4642234"
+    },
+    "scripts/verify_results.py": {
+      "sha256": "3fa5404f6b71662d37ede8dd09624e188f9a284ac4b937a083db58f6bb33d0ef"
+    },
+    "src/stationary_graph_benchmark/__init__.py": {
+      "sha256": "e8d5fde0c39c572403fead5e22a7061b25f00724306123d48bec9ac4ee4edec0"
+    },
+    "src/stationary_graph_benchmark/aggregation.py": {
+      "sha256": "004adc3b3459ffd7a2340c707854c2acce4422da7851e2cce50d51cd349ac1dd"
+    },
+    "src/stationary_graph_benchmark/benchmark.py": {
+      "sha256": "f2f229c5ce9681df9c557c42c3e551fd2019343abdf6cd2f128b2135ff2daac6"
+    },
+    "src/stationary_graph_benchmark/bootstrap.py": {
+      "sha256": "79c0969e16ef7dbde2e7304ece939416caa463c79ddda96f9d020541d8c7003e"
+    },
+    "src/stationary_graph_benchmark/config.py": {
+      "sha256": "f0b3b910fc23621a6e2983da072767331e2ed01ed6939b18dffd54107c131798"
+    },
+    "src/stationary_graph_benchmark/figures.py": {
+      "sha256": "1e8471279e5cd565fc2b0147e42fcaab8389dcc34475e96667002dbedb84b99b"
+    },
+    "src/stationary_graph_benchmark/graphs.py": {
+      "sha256": "64c1edde2c6942ac9833937b7a5741c0559fa170ceed158cd309b2beafeb1d6f"
+    },
+    "src/stationary_graph_benchmark/methods.py": {
+      "sha256": "998d7dbc83bc583bd701902f3927ae3baeb47ad69d5e929c55223288570fafb3"
+    },
+    "src/stationary_graph_benchmark/metrics.py": {
+      "sha256": "b76fc9b8636daeb36ca49db245dbac09496e23292d0623efd1af1a15b65636ef"
+    },
+    "src/stationary_graph_benchmark/preprocessing.py": {
+      "sha256": "85b28a4b173a474eaa10cbe05e75c692093b52ea791811723fb8c3df227873f9"
+    },
+    "src/stationary_graph_benchmark/simulation.py": {
+      "sha256": "ed6498598614f2fccee7d38eca97979001dfba8ae6658651f804ff9a07bdeac9"
+    }
+  },
+  "reference_tables": {
+    "bootstrap_intervals.csv": {
+      "sha256": "45a76f1a61a34206452ce1312bd92efae8b78e2fdaff1bd3d3e555045aaefd58",
+      "rows": 220
+    },
+    "dynamic_heterogeneity.csv": {
+      "sha256": "98cbe4b21e6f6cac44b4a647acddab35c280434590284248b1f62a7faea452e9",
+      "rows": 8
+    },
+    "edge_strength.csv": {
+      "sha256": "52fd4e2c7cc89b65ddb5e10ad50c06b737c0d8e84105dbce9d483c37353884b4",
+      "rows": 8
+    },
+    "fdr_sensitivity.csv": {
+      "sha256": "695c6efa185c46612a2de6b9dd71cabc5e81c9c557db72bb8add6c091e033661",
+      "rows": 10
+    },
+    "graph_topology.csv": {
+      "sha256": "09a83d8c38989f16be863b2910ba3f881d84a91dbacbcaa90990e934992790cd",
+      "rows": 12
+    },
+    "main_results.csv": {
+      "sha256": "7fd32401ec8a5b52cc66890f3ca6e624322aeea87fafd8f5bb0a42859ae694ab",
+      "rows": 20
+    },
+    "paired_contrast_intervals.csv": {
+      "sha256": "9671b22c3cd2afb9d65b5ac149651e6d4881b27457bd44270f78dccef8c5132f",
+      "rows": 120
+    },
+    "paired_contrasts.csv": {
+      "sha256": "7e753ac9dd1d93282f28230346a5597e4276b546bd6bf76e4a51df5d2b70fd6b",
+      "rows": 12
+    },
+    "persistence.csv": {
+      "sha256": "a42e5f05a5670b6c8026b68bb6271e6bcb329031094b475a74879cec8e617da4",
+      "rows": 8
+    }
+  },
+  "reproduction": {
+    "raw_to_derived": "scripts/prepare_data.py",
+    "derived_to_batches": "scripts/run_benchmark.py",
+    "batches_to_tables": "scripts/analyze_results.py",
+    "tables_to_figures": "scripts/make_figures.py",
+    "table_comparison": "scripts/verify_results.py"
+  },
+  "reproduction_environment": {
+    "statsmodels": "0.14.2",
+    "requirements": "requirements.txt"
+  }
+}
